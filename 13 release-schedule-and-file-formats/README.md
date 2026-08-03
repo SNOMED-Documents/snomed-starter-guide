@@ -45,11 +45,7 @@ The RF2 specification provides a history tracking mechanism within the distribut
 
 **Delta Release:** A 'Delta' release contains only those component versions created, inactivated or changed since the previous release. The 'Delta' release is much smaller than a 'Full' release and is ideal for updating a 'Full' release of the previous version. Adding a 'Delta' release to the previous version's 'Full' release will update the installation to a 'Full' release of the current Version. Note that a Delta release is not included as part of the International release but Delta release files can be generated. (See [https://github.com/IHTSDO/delta-generator-tool](https://github.com/IHTSDO/delta-generator-tool) for details.)
 
-
-
-<figure><img src="../images/29952978.png" alt=""><figcaption></figcaption></figure>
-
-
+<figure><img src="../.gitbook/assets/29952978.png" alt=""><figcaption></figcaption></figure>
 
 **Snapshot Release:** A 'Snapshot' release contains the most recent version of every component released up to the time of the snapshot. The version of each component contained in a snapshot is the most recent version of that component at the release time. The 'Snapshot' release is useful for a simple installation but does not provide a history or retrospective view of the terminology.
 
@@ -65,9 +61,4 @@ In Snapshot Release files
 
 In Full Release files, concepts, descriptions and relationships may be represented by more than one row. In this case each row represents the state of the component at a stated point in time.
 
-
-
-
-
-
-<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&entry.1767247133=Starter+Guide&entry.670899847=Release%20Schedule%20and%20File%20Formats" class="button primary">Provide Feedback</a>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&#x26;entry.1767247133=Starter+Guide&#x26;entry.670899847=Release%20Schedule%20and%20File%20Formats" class="button primary">Provide Feedback</a>

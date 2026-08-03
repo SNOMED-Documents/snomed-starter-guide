@@ -14,7 +14,7 @@ Understanding the benefits of SNOMED CT will inform key decisions and the develo
 
 SNOMED CT supports the development of comprehensive high-quality clinical content in health records. It provides a standardized way to represent clinical phrases captured by the clinician and enables automatic interpretation of these. SNOMED CT is a clinically validated, semantically rich, controlled vocabulary that facilitates evolutionary growth in expressivity to meet emerging requirements.
 
-<figure><img src="../images/29952939.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/29952939.png" alt=""><figcaption></figcaption></figure>
 
 ### Electronic Health Records
 
@@ -51,9 +51,4 @@ SNOMED CT enabled health records inform evidence based health care decisions by:
 * Limiting the frequency and impact of adverse healthcare events.
 * Raising the cost-effectiveness and quality of care delivered to populations.
 
-
-
-
-
-
-<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&entry.1767247133=Starter+Guide&entry.670899847=SNOMED%20CT%20Benefits" class="button primary">Provide Feedback</a>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&#x26;entry.1767247133=Starter+Guide&#x26;entry.670899847=SNOMED%20CT%20Benefits" class="button primary">Provide Feedback</a>

@@ -61,7 +61,7 @@ The range for the attribute |associated morphology| is the concept <mark style="
 
 _Examples of the domain and range specified for the attributes_ _<mark style="color:blue;">|</mark>finding site<mark style="color:blue;">|</mark>_ _and_ _<mark style="color:blue;">|</mark>laterality<mark style="color:blue;">|</mark>_
 
-<figure><img src="../images/29952962.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/29952962.png" alt=""><figcaption></figcaption></figure>
 
 Some SNOMED CT attributes (or relationship types) have a hierarchical relationship to one another. The hierarchy formed from such relationships is known as an 'attribute hierarchy'. In an attribute hierarchy, one general attribute is the parent of one or more specific subtypes of that attribute. Subtypes of a concept defined using the more general attribute can be defined using a more specific subtype of that attribute. For example, <mark style="color:blue;">|</mark>after<mark style="color:blue;">|</mark>, <mark style="color:blue;">|</mark>causative agent<mark style="color:blue;">|</mark> and <mark style="color:blue;">|</mark>due to<mark style="color:blue;">|</mark> are subtypes of <mark style="color:blue;">|</mark>associated with<mark style="color:blue;">|</mark>, because they have a more specific meaning.
 

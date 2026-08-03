@@ -33,7 +33,7 @@ Members undertake a range of activities related to their involvement in SNOMED I
 
 An overview of SNOMED International governance and advisory structures are shown in the following figure.
 
-<figure><img src="../images/291078243.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/291078243.png" alt=""><figcaption></figcaption></figure>
 
 ## General Assembly
 

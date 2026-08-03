@@ -22,7 +22,7 @@ SNOMED CT itself is only a part of the solution to addressing the requirements f
 
 SNOMED CT is useful for clinical documentation, as it supports the representation of detailed clinical information, in a way that can be processed automatically. Realization of the capability of SNOMED CT to support clinical information and meaning based retrieval requires careful consideration of the actual setting, in terms of scope of use, record structure, data entry, data retrieval and communication.
 
-<figure><img src="../images/29952970.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/29952970.png" alt=""><figcaption></figcaption></figure>
 
 ### Implementation Examples
 
@@ -83,9 +83,4 @@ Yes, many clinical information systems use SNOMED CT to varying degrees and many
 
 You can see other examples of implementations using SNOMED CT in a dynamically maintained list at [https://www.snomed.org/snomed-in-action](https://www.snomed.org/snomed-in-action). This site also allows you to add summaries of implementations that you are involved in.
 
-
-
-
-
-
-<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&entry.1767247133=Starter+Guide&entry.670899847=SNOMED%20CT%20Implementation" class="button primary">Provide Feedback</a>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&#x26;entry.1767247133=Starter+Guide&#x26;entry.670899847=SNOMED%20CT%20Implementation" class="button primary">Provide Feedback</a>

@@ -15,7 +15,7 @@ The SNOMED CT logical model defines the way in which each type of SNOMED CT comp
 
 **Logical Model Overview**
 
-<figure><img src="../images/29952944.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/29952944.png" alt=""><figcaption></figcaption></figure>
 
 ### Concepts
 
@@ -37,7 +37,7 @@ A Definition is a textual description that has been applied to some SNOMED CT co
 
 _Example of descriptions for a single concept (US - English)_
 
-<figure><img src="../images/29952957.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/29952957.png" alt=""><figcaption></figcaption></figure>
 
 ### Relationships
 
@@ -45,7 +45,7 @@ A relationship represents an association between two concepts. Relationships are
 
 Example of _attribute relationships_
 
-<figure><img src="../images/29952955.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/29952955.png" alt=""><figcaption></figcaption></figure>
 
 #### Subtype Relationships
 
@@ -53,7 +53,7 @@ Subtype relationships are the most widely used type of relationship. Subtype rel
 
 _Example of_ _is a relationships_
 
-<figure><img src="../images/29952953.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/29952953.png" alt=""><figcaption></figcaption></figure>
 
 The <mark style="color:blue;">|</mark>is a<mark style="color:blue;">|</mark> relationships form the hierarchies of SNOMED CT. They are therefore also known as hierarchical relationships. The source concept of the <mark style="color:blue;">|</mark>is a<mark style="color:blue;">|</mark> relationship has a more specific clinical meaning than the target concept. This means that the level of clinical detail of the concepts increases with the depth of the hierarchies.
 
@@ -63,7 +63,7 @@ Each concept can have <mark style="color:blue;">|</mark>is a<mark style="color:b
 
 _Illustration of SNOMED CT subtype hierarchy and terms used to describe it_
 
-<figure><img src="../images/29952951.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/29952951.png" alt=""><figcaption></figcaption></figure>
 
 #### Attribute Relationships
 
@@ -73,7 +73,7 @@ The following example shows the defining relationships of the concept <mark styl
 
 _Example of defining relationships_
 
-<figure><img src="../images/29952949.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/29952949.png" alt=""><figcaption></figcaption></figure>
 
 Unlike <mark style="color:blue;">|</mark>is a<mark style="color:blue;">|</mark> relationships, which are used to define all concepts, the applicability of each type of attribute relationship is limited to a defined domain and range. The domain refers to the concepts that can serve as source concepts for that type of attribute relationship. The range refers to the concepts that can serve as destinations (values) for those attributes. The domain and range specification ensure consistent definitions that can be used to infer additional semantic relationships to deliver reliable meaning-based retrieval of the composed meanings.
 
@@ -81,7 +81,7 @@ The first example below violates the domain constraint of <mark style="color:blu
 
 _Example of erroneous relationships_
 
-<figure><img src="../images/29952947.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/29952947.png" alt=""><figcaption></figcaption></figure>
 
 ### Defined and Primitive Concepts
 
@@ -102,9 +102,4 @@ Reference Sets (Refsets) are a standard way to represent additional non-defining
 * **Structuring and ordering of lists and hierarchies** to display concepts in convenient structured lists or tree-view controls to assist entry of particular data items.
 * **Maps to or from other code systems** the maps supported by Reference Sets includes simple one-to-one maps and more complex maps requiring human-readable advice or machine processable rules to resolve ambiguities.
 
-
-
-
-
-
-<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&entry.1767247133=Starter+Guide&entry.670899847=SNOMED%20CT%20Logical%20Model" class="button primary">Provide Feedback</a>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&#x26;entry.1767247133=Starter+Guide&#x26;entry.670899847=SNOMED%20CT%20Logical%20Model" class="button primary">Provide Feedback</a>

@@ -1,3 +1,32 @@
+---
+icon: play
+cover: .gitbook/assets/GitBook Banner.png
+coverY: 0
+coverHeight: 117
+layout:
+  width: default
+  cover:
+    visible: true
+    size: hero
+    mask: none
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: false
+  tags:
+    visible: true
+  actions:
+    visible: true
+---
+
 # SNOMED CT Starter Guide
 
 The SNOMED CT Starter Guide is designed as a practical introduction for anyone interested in understanding SNOMED CT, the global standard for clinical terminology. Its goal is to provide a high-level, accessible overview that helps readers begin exploring how SNOMED CT supports effective healthcare information management.
@@ -6,9 +35,4 @@ The SNOMED CT Starter Guide is designed as a practical introduction for anyone i
 
 {% include "https://app.gitbook.com/s/5ePKL1wPtOcE6DS3HJBR/~/reusable/MLPTPVV150ldNmCkOl87/" %}
 
-
-
-
-
-
-<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&entry.1767247133=Starter+Guide&entry.670899847=SNOMED%20CT%20Starter%20Guide" class="button primary">Provide Feedback</a>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&#x26;entry.1767247133=Starter+Guide&#x26;entry.670899847=SNOMED%20CT%20Starter%20Guide" class="button primary">Provide Feedback</a>
