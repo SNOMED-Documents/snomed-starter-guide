@@ -53,7 +53,7 @@ Subtype relationships are the most widely used type of relationship. Subtype rel
 
 _Example of_ _is a relationships_
 
-<figure><img src="../.gitbook/assets/29952953.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/cellulitis-hierarchy-corrected.png" alt=""><figcaption></figcaption></figure>
 
 The <mark style="color:blue;">|</mark>is a<mark style="color:blue;">|</mark> relationships form the hierarchies of SNOMED CT. They are therefore also known as hierarchical relationships. The source concept of the <mark style="color:blue;">|</mark>is a<mark style="color:blue;">|</mark> relationship has a more specific clinical meaning than the target concept. This means that the level of clinical detail of the concepts increases with the depth of the hierarchies.
 
